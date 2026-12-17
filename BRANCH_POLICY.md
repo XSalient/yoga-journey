@@ -137,7 +137,7 @@ Before making ANY changes:
 ✓ git status              # Shows: "On branch main"
 ✓ git log --oneline -1    # Shows: latest commit
 ✓ git pull origin main    # Shows: "Already up to date"
-✓ npm run build           # Shows: 0 errors
+✓ pnpm run build           # Shows: 0 errors
 ```
 
 All checks must pass. If any fail, DO NOT PROCEED.
@@ -155,7 +155,7 @@ All checks must pass. If any fail, DO NOT PROCEED.
         ↓
 4. Edit files
         ↓
-5. Verify: npm run build (0 errors)
+5. Verify: pnpm run build (0 errors)
         ↓
 6. git add .
         ↓

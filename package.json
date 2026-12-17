@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "preinstall": "node -e \"if(!/pnpm/.test(process.env.npm_config_user_agent||'')){console.error('Use pnpm for this project.');process.exit(1)}\"",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
@@ -24,5 +25,6 @@
     "autoprefixer": "^10.4.16",
     "typescript": "^5.2.2",
     "vite": "^5.0.8"
-  }
+  },
+  "packageManager": "pnpm@12.29.0"
 }

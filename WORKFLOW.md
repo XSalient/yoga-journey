@@ -174,7 +174,7 @@ git status
 
 2. **Make changes and test locally**
    ```bash
-   npm run dev
+   pnpm run dev
    ```
 
 3. **Commit with clear messages**

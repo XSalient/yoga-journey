@@ -84,7 +84,7 @@ git push origin main
 ## Troubleshooting
 
 **Build fails:**
-- Check `npm run build` locally first
+- Check `pnpm run build` locally first
 - Review Vercel build logs: Settings → Build & Development Settings
 
 **Tailwind not loading:**

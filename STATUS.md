@@ -11,7 +11,7 @@
 |-----------|--------|---------|
 | **GitHub Repo** | ✅ LIVE | https://github.com/XSalient/yoga-journey (12 commits, feature branch) |
 | **Vercel Deploy** | ✅ FIXED | https://yoga-journey.vercel.app (404 resolved) |
-| **Local Build** | ✅ WORKS | `npm run build` succeeds, 279KB JS + 18KB CSS |
+| **Local Build** | ✅ WORKS | `pnpm run build` succeeds, 279KB JS + 18KB CSS |
 | **TypeScript** | ✅ CLEAN | No compilation errors |
 | **SPA Routing** | ✅ WORKING | All pages route correctly, navigation live |
 | **Form Email** | ✅ WORKING | Simple Forms API integrated and live |
@@ -264,13 +264,13 @@ journey-within/
 **To deploy or test:**
 ```bash
 # Local development
-npm install && npm run dev
+pnpm install && pnpm run dev
 
 # Build for production
-npm run build
+pnpm run build
 
 # Preview production build
-npm run preview
+pnpm run preview
 
 # Deploy to Vercel (auto from GitHub)
 git push origin claude/journey-within-mvp-progress-gab0jy

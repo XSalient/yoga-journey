@@ -15,8 +15,8 @@ Responsive React/TypeScript web app with Tailwind CSS. Six-page design covering 
 ## 🚀 Setup
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm run dev
 ```
 
 Visit `http://localhost:5173`

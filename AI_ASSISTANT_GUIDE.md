@@ -67,7 +67,7 @@ nothing to commit, working tree clean
 
 ```bash
 # Verify TypeScript compiles
-npm run build
+pnpm run build
 
 # Should show:
 # ✓ built in X.XXs
@@ -144,9 +144,9 @@ You can now:
 
 ### Scenario: Build fails locally
 
-1. Run: `npm install` (fresh dependencies)
-2. Run: `npm run build` again
-3. If still fails, check: `npm run dev` (dev mode may work even if build fails)
+1. Run: `pnpm install` (fresh dependencies)
+2. Run: `pnpm run build` again
+3. If still fails, check: `pnpm run dev` (dev mode may work even if build fails)
 
 ---
 
@@ -162,13 +162,13 @@ git checkout main
 git pull origin main
 
 # 3. Verify the build works
-npm run build
+pnpm run build
 
 # 4. Make your changes
 # [Edit files...]
 
 # 5. Test locally (recommended)
-npm run dev
+pnpm run dev
 
 # 6. Commit with clear message
 git add .

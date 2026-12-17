@@ -228,7 +228,7 @@
       "Read STATUS.md for full project details",
       "Read WORKFLOW.md for development workflow",
       "Run: git checkout main && git pull origin main",
-      "Run: npm run build (should succeed with 0 errors)",
+      "Run: pnpm run build (should succeed with 0 errors)",
       "Check: https://yoga-journey.vercel.app/ (should be live)"
     ],
     "single_source_of_truth": {
@@ -240,7 +240,7 @@
     "development_workflow": [
       "Always work on 'main' branch (never feature branches)",
       "Pull before starting: git pull origin main",
-      "Make changes, test locally: npm run dev",
+      "Make changes, test locally: pnpm run dev",
       "Commit: git add . && git commit -m 'message'",
       "Push to production: git push origin main",
       "Vercel auto-deploys in 30-60 seconds"
@@ -254,7 +254,7 @@
     "if_vercel_fails": [
       "Check https://yoga-journey.vercel.app/",
       "Review Vercel build logs",
-      "Run: npm run build locally to verify",
+      "Run: pnpm run build locally to verify",
       "If build fails locally, fix and push to main"
     ],
     "if_form_fails": [
@@ -266,7 +266,7 @@
       "1. .ai-status (2 min overview)",
       "2. STATUS.md (5 min full details)",
       "3. WORKFLOW.md (understand dev workflow)",
-      "4. Run: npm run build (verify it works)",
+      "4. Run: pnpm run build (verify it works)",
       "5. Ask: what would you like to enhance or change?"
     ]
   }
